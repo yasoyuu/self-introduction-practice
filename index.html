@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介</title>
+</head>
+<body>
+    <h1>自己紹介</h1>
+    <h2>プロフィール</h2>
+    <p>名前:八十島悠太</p>
+    <p>年齢:25歳</p>
+    <p>出身地:神奈川県</p>
+    <p>趣味:プログラミング、読書</p>
+    <h2>好きなもの</h2>
+    <ul>
+    <li>ラーメン</li>
+    <li>カレー</li>
+    <li>寿司</li>
+</ul>
+    <h2>今年の目標</h2>
+    <ol>
+    <li>Laravelコードをマスターする</li>
+    <li>毎日コードを書く</li>
+    <li>ポートフォリオを作成する</li>
+</ol>
+    <h2>リンク</h2>
+    <a href="https://github.com/?locale=ja" target="_blank">私のGithub</a>
+    <h2>好きな風景</h2>
+    <img src="https://www.gltjp.com/ja/article/item/20584/" alt="景色">
+    <h2>お問い合わせ</h2>
+    <form action="/submit" method="POST">
+    <div>
+    <label for="name">お名前:<input type="text" id="name" name="name" required></label>
+    </div>
+    <div>
+    <p>お問い合わせ種別<select name="TURBO"></p>
+    <option value="general">-- 選択してください --</option>
+    <option value="general">一般</option>
+    <option value="general">その他</option>
+</select>
+</div>
+<div>
+<p>お問い合わせ内容<textarea name="message" rows="5"></textarea></p>
+<button type="submit">送信する</button>
+</div>
+    </form>
+
+</body>
+</html>
